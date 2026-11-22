@@ -1,16 +1,111 @@
-# React + Vite
+# CALENDAR OS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**WORKS DIGITAL / Business & System Design**
 
-Currently, two official plugins are available:
+A calendar and operations management application developed as part of the Works Digital project.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 1. Overview
 
-## React Compiler
+CALENDAR OS is a web-based calendar management application designed to provide a centralized view of schedules and operational information.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+本プロジェクトでは、複数のカレンダー情報や業務情報を統合的に管理できるアプリケーションの開発を目指しています。
 
-## Expanding the ESLint configuration
+現在は、基本的な画面構成とユーザーインターフェースの開発を進めています。
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 2. Current Features
+
+現在実装されている機能：
+
+- Dashboard
+- Calendar
+- Capacity
+- Settings
+- React Routerによるページ遷移
+- サイドバーからのDashboardへのナビゲーション
+
+※ 現在はUIを中心としたプロトタイプです。一部の表示データはサンプルです。
+
+## 3. Tech Stack
+
+| Category | Technology |
+|---|---|
+| Frontend | React |
+| Build Tool | Vite |
+| Language | JavaScript |
+| Styling | CSS |
+| Routing | React Router |
+| Version Control | Git / GitHub |
+| Deployment | Vercel |
+
+## 4. Project Structure
+
+```text
+calendar-app/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Calendar.jsx
+│   │   ├── Capacity.jsx
+│   │   └── Settings.jsx
+│   ├── styles/
+│   │   ├── Dashboard.css
+│   │   ├── Calendar.css
+│   │   ├── Capacity.css
+│   │   └── Settings.css
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+└── package.json
+```
+
+## 5. Getting Started
+
+### Requirements
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+ローカル開発サーバーを起動し、ブラウザから表示を確認します。
+
+## 6. Roadmap
+
+今後の開発予定：
+
+- [x] Basic UI implementation
+- [x] Page routing
+- [x] Sidebar navigation
+- [ ] Custom cursor and motion effects
+- [ ] Calendar interaction
+- [ ] Database integration
+- [ ] Google Calendar integration
+- [ ] API development
+- [ ] Authentication and access control
+
+## 7. Development Status
+
+**Status: In Development**
+
+本プロジェクトは、Works Digitalの業務管理・情報統合サービス構想の一環として開発しています。
+
+機能やシステム構成は、開発の進捗に応じて段階的に更新します。
+
+---
+
+WORKS DIGITAL  
+Business & System Design
