@@ -50,6 +50,13 @@ body {
   transform: translateY(0);
 }
 
+/* Magnet Effect */
+.motion-enabled [data-magnet] {
+  display: inline-block;
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+
 /* Desktop only */
 @media (hover: hover) and (pointer: fine) {
   body.motion-enabled {

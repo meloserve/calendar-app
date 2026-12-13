@@ -39,13 +39,40 @@ function App() {
     let currentX = 0;
     let currentY = 0;
     let animationId;
+    let activeMagnet = null;
 
-    // Mouse position
-    const handleMouseMove = (event) => {
-      mouseX = event.clientX;
-      mouseY = event.clientY;
-      cursor.style.opacity = "1";
-    };
+    // Mouse position + Magnet
+const handleMouseMove = (event) => {
+  mouseX = event.clientX;
+  mouseY = event.clientY;
+
+  cursor.style.opacity = "1";
+
+  const target = event.target;
+  const magnet =
+    target instanceof Element
+      ? target.closest("[data-magnet]")
+      : null;
+
+  if (activeMagnet && activeMagnet !== magnet) {
+    activeMagnet.style.transform = "";
+  }
+
+  activeMagnet = magnet;
+
+  if (magnet) {
+    const rect = magnet.getBoundingClientRect();
+
+    const offsetX =
+      (event.clientX - (rect.left + rect.width / 2)) * 0.2;
+
+    const offsetY =
+      (event.clientY - (rect.top + rect.height / 2)) * 0.2;
+
+    magnet.style.transform =
+      `translate(${offsetX}px, ${offsetY}px)`;
+  }
+};
 
     // Cursor hover
     const handleMouseOver = (event) => {

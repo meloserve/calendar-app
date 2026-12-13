@@ -15,12 +15,20 @@ export default function Dashboard({ onNavigate }) {
       <p>CALENDAR OS</p>
      </div>
 
-        <nav>
-          <p onClick={() => onNavigate("dashboard")}>01 DASHBOARD</p>
-          <p onClick={() => onNavigate("calendar")}>02 CALENDAR</p>
-          <p onClick={() => onNavigate("capacity")}>03 CAPACITY</p>
-          <p onClick={() => onNavigate("settings")}>04 SETTINGS</p>
-        </nav>
+<nav>
+  <p data-magnet onClick={() => onNavigate("dashboard")}>
+    01 DASHBOARD
+  </p>
+  <p data-magnet onClick={() => onNavigate("calendar")}>
+    02 CALENDAR
+  </p>
+  <p data-magnet onClick={() => onNavigate("capacity")}>
+    03 CAPACITY
+  </p>
+  <p data-magnet onClick={() => onNavigate("settings")}>
+    04 SETTINGS
+  </p>
+</nav>
 
         <div className="profile">
           <p>TETTA ITO</p>
